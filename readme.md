@@ -13,8 +13,7 @@
 <pre>
 🎯 Em foco atualmente<br>
 📊 Migrando do suporte de T.I. para Análise de Dados<br>
-🎓 Cursando ADS (2º semestre)<br>
-🧪 Desenvolvendo um sistema com IA para faculdade: Sistema que análisa plantas de casa e gera um atestado de vulnerabilidade com recomendação de produtos.<br>
+🎓 Cursando ADS (3º semestre)<br>
 🚀 Publicando um projeto novo por semana aqui no GitHub para construir portfólio de analise de dados
 🛠️ Tecnologias em desenvolvimento
 </pre>
