@@ -51,10 +51,10 @@
 <table width="100%">
   <tr>
    <td width="50%" valign="top">
-  <h4>🎲 Do Junior ao Senior em dados</h4>
-  <p>Pojeto com finalidade de consolidar conhecimentos iniciais e avançados em SQL, Python, BI para tratamento e modelagem de dados.</p>
+  <h4>🎲 Do Junior ao Senior </h4>
+  <p>Pojeto com finalidade de consolidar conhecimentos iniciais e avançados em SQL, Python, BI, Excel, API arquitetura e desenvolvimento orientado a objeto.</p>
   <br />
-  <a href="">📂 Ver Repositório</a>
+  <a href="https://github.com/santanasamuelsousa/Roadmap-Dados.git">📂 Ver Repositório</a>
 </td>
     <td width="50%" valign="top">
       <h4>👨🏻‍💻 Desenvolvimento Mobile</h4>
